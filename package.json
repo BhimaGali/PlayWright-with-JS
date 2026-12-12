@@ -1,0 +1,13 @@
+{
+  "name": "javascriptforplaywrightsa20267",
+  "version": "1.0.0",
+  "description": "This is for basic JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Bhima Gali",
+  "license": "ISC",
+  "type": "module"
+}
